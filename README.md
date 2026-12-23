@@ -1,50 +1,120 @@
-## 🎤 Industry Talk 1 – From Developer to CEO: The Perfect Blend of Technology and Business
 
-### Overview
+# 🎤 Industry Talk 1: From Developer to CEO – The Perfect Blend of Technology and Business
 
-As part of **SECP1513 – Technology and Information System**, I participated in an industry talk titled **“From Developer to CEO: The Perfect Blend of Technology and Business.”**
+<p align="center">
+  <img src="https://img.shields.io/badge/🎓_UTM-Industry_Talk_1-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/📚_Course-SECP1513-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/💻_Topic-Technology_&_Business-purple?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <i>Exploring how technology, leadership, and business work together to create real-world impact.</i>
+</p>
+
+---
+
+## 🌟 Overview
+
+As part of **SECP1513 – Technology and Information System**, I participated in an industry talk titled **"From Developer to CEO: The Perfect Blend of Technology and Business."**
 
 The webinar featured **Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak**, CEO of AR Mechatronics PLT.
 
-- **Event:** TIS Webinar – Industry Talk 1
-- **Date:** 26 October 2026
-- **Time:** 2:00 PM – 4:00 PM
-- **Platform:** Cisco Webex
-- **Assignment:** Assignment 2 – Poster on Industry Talk
+### 📌 Event Information
 
-### Assignment Description
+| Details | Information |
+|:---|:---|
+| 🎤 Event | TIS Webinar – Industry Talk 1 |
+| 📅 Date | 26 October 2026 |
+| ⏰ Time | 2:00 PM – 4:00 PM |
+| 🌐 Platform | Cisco Webex |
+| 📚 Course | SECP1513 – Technology and Information System |
+| 📝 Assignment | Assignment 2 – Poster on Industry Talk |
 
-For this assignment, my group was required to design an A4 poster based on the industry talk. The poster included an executive summary, introduction, content related to the issues discussed during the talk, and personal reflection.
+---
 
-The objective was to understand the relationship between technology and business and how ICT professionals can contribute meaningfully to the industry.
+## 📝 Assignment Description
 
-### 📄 Industry Talk Poster
+For this assignment, my group was required to design an **A4 poster** based on the industry talk.
+
+The poster included:
+- 📌 Executive Summary
+- 📖 Introduction
+- 💡 Content related to the issues discussed during the talk
+- 💭 Personal Reflection
+
+**🎯 Objective**
+
+To understand the relationship between technology and business and how ICT professionals can contribute meaningfully to the industry.
+
+---
+
+## 📄 Industry Talk Poster
+
+<p align="center">
+  <img src="https://img.shields.io/badge/📑_Assignment-Industry_Talk_Poster-orange?style=for-the-badge" />
+</p>
 
 Click the link below to view my Industry Talk assignment.
 
-[📥 View / Download Industry Talk Poster (PDF)](documents/Industry-Talk-Poster.pdf)
+<p align="center">
+  <a href="documents/Industry-Talk-Poster.pdf">
+    <img src="https://img.shields.io/badge/📥_View_&_Download-Industry_Talk_Poster-red?style=for-the-badge" />
+  </a>
+</p>
 
-### Key Learning Outcomes
+---
 
-- Gained exposure to the connection between technology and business.
-- Learned about the importance of understanding both technical and business perspectives.
-- Recognised the role of ICT professionals in supporting industry needs.
-- Improved my ability to summarise information and communicate ideas through poster design.
+## 💡 Key Learning Outcomes
 
-### Personal Reflection
+Through this industry talk, I gained several valuable insights:
 
-This industry talk helped me understand that working in the technology field involves more than just programming and technical knowledge. ICT professionals also need communication, leadership, problem-solving and business understanding.
+- 🌐 Gained exposure to the connection between technology and business.
+- 🤝 Learned about the importance of understanding both technical and business perspectives.
+- 💻 Recognised the role of ICT professionals in supporting industry needs.
+- 🎨 Improved my ability to summarise information and communicate ideas through poster design.
 
-I realised that technology can create greater value when it is aligned with business goals and real-world needs. As a Computer Science student specialising in Computer Networks and Security, this motivated me to continue improving my technical skills while developing a broader understanding of how technology is used in industry.
+---
 
-### Skills Developed
+## 💭 Personal Reflection
 
-- Communication and presentation
-- Information summarisation
-- Poster design and visual organisation
-- Critical thinking and reflection
-- Understanding the relationship between technology and business
+This industry talk helped me understand that working in the technology field involves more than just programming and technical knowledge. ICT professionals also need **communication, leadership, problem-solving and business understanding**.
 
-### Conclusion
+I realised that technology can create greater value when it is aligned with business goals and real-world needs.
 
-Overall, this assignment provided an opportunity to explore the importance of ICT in the business world. It strengthened my understanding that successful technology professionals should combine technical expertise with communication, leadership and business awareness.
+As a **Computer Science student specialising in Computer Networks and Security**, this motivated me to continue improving my technical skills while developing a broader understanding of how technology is used in industry.
+
+---
+
+## 🚀 Skills Developed
+
+| Skill | Description |
+|:---|:---|
+| 🗣️ Communication | Improving communication and presentation abilities |
+| 📚 Information Summarisation | Identifying and organising important information |
+| 🎨 Poster Design | Developing visual organisation and design skills |
+| 🧠 Critical Thinking | Analysing ideas and reflecting on key concepts |
+| 💼 Business Awareness | Understanding the relationship between technology and business |
+
+---
+
+## 🎯 Conclusion
+
+Overall, this assignment provided an opportunity to explore the importance of ICT in the business world.
+
+It strengthened my understanding that successful technology professionals should combine **technical expertise with communication, leadership and business awareness**.
+
+Technology is not just about developing solutions — it is also about understanding people, businesses, and the real-world problems that technology can solve.
+
+---
+
+<p align="center">
+  <b>✨ Technology + Business + Leadership = Greater Impact ✨</b>
+  <br/>
+  <i>Learning today, leading tomorrow.</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/UTM-SECP1513-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Industry_Talk-01-purple?style=flat-square" />
+</p>
+
