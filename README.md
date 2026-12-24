@@ -77,11 +77,13 @@ Through this industry talk, I gained several valuable insights:
 
 ## 💭 Personal Reflection
 
-This industry talk helped me understand that working in the technology field involves more than just programming and technical knowledge. ICT professionals also need **communication, leadership, problem-solving and business understanding**.
+Attending the industry talk **"From Developer to CEO: The Perfect Blend of Technology and Business"** helped me understand the importance of combining technical knowledge with business skills. I learned that developing a successful technology solution is not just about programming or creating software. It is also important to understand customer needs and solve real-world problems.
 
-I realised that technology can create greater value when it is aligned with business goals and real-world needs.
+I also gained knowledge about developing a Minimum Viable Product (MVP), understanding business models and improving products based on user feedback. In addition, I realised that data security, privacy and responsible use of AI are important in building trust in technology.
 
-As a **Computer Science student specialising in Computer Networks and Security**, this motivated me to continue improving my technical skills while developing a broader understanding of how technology is used in industry.
+As a Computer Science student specialising in Computer Networks and Security, this talk reminded me that technical skills alone are not enough to succeed in the industry. I should also improve my communication, leadership and problem-solving skills.
+
+Overall, this industry talk broadened my understanding of the technology industry and motivated me to become a well-rounded professional who can combine technical knowledge with business understanding.
 
 ---
 
