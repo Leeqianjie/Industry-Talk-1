@@ -11,6 +11,9 @@
   <i>Exploring how technology, leadership, and business work together to create real-world impact.</i>
 </p>
 
+<p align="center">
+  <img src="images/picture1.jpg" width="500" alt="IndustryTalkPhoto1">
+</p>
 ---
 
 ## 🌟 Overview
