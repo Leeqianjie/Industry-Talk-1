@@ -53,9 +53,9 @@ To understand the relationship between technology and business and how ICT profe
 <p align="center">
   <img src="https://img.shields.io/badge/📑_Assignment-Industry_Talk_Poster-orange?style=for-the-badge" />
 </p>
-
+<p align="center">
 Click the link below to view my Industry Talk assignment.
-
+</p>
 <p align="center">
   <a href="documents/Industry-Talk-Poster.pdf">
     <img src="https://img.shields.io/badge/📥_View_&_Download-Industry_Talk_Poster-red?style=for-the-badge" />
