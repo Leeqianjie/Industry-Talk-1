@@ -14,7 +14,7 @@
 <p align="center">
   <img src="documents/picture4.png" width="500" alt="IndustryTalkPhoto1">
 </p>
----
+
 
 ## 🌟 Overview
 
