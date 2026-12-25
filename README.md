@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="IndustryTalkPhoto1.jpg" width="500" alt="IndustryTalkPhoto1.png">
+  <img src="IndustryTalkPhoto1.png" width="500" alt="IndustryTalkPhoto1">
 </p>
 ---
 
